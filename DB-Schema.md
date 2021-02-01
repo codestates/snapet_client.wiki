@@ -1,1 +1,1 @@
-![스키마](file:///home/jungwan/Downloads/DB%20Schema.png)
+![](https://user-images.githubusercontent.com/58412533/89765812-052e7580-db32-11ea-92b8-89a8f325e74c.png)
