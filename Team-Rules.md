@@ -1,5 +1,3 @@
-🛠
-김현규 edited this page on 16 Sep 2020 · 2 revisions
 # Team Rules:
 ### PR 형식
 - [Client] / #88 / edit: readme
