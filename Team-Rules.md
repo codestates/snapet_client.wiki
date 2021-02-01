@@ -32,6 +32,6 @@
 - recommended
 
 # Node version:
-V12.18.2
+### V12.18.2
 # React Native version:
-V0.63
+### V0.63
