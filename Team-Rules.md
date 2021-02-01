@@ -16,7 +16,8 @@
 ### branch 이름 형식 -
 - feat / login
 - fix / readme
-- [참고 자료](https://hyeran-story.tistory.com/99)
+- [참고 자료1](https://hyeran-story.tistory.com/99)
+- [참고 자료2](https://gmlwjd9405.github.io/2018/05/11/types-of-git-branch.html)
 
 ### 변수 이름 - Camel-case
 - clientLogin
