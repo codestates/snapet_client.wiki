@@ -1,8 +1,8 @@
 - [🐶 Home](https://github.com/codestates/snapet_client/wiki)
-✔️
+
 - 🐱 The Team
   - [Roles ](https://github.com/codestates/snapet_client/wiki/The-Team)
-  - [Rules ](https://github.com/codestates/snapet_client/wiki/Team-Rules)
+  - [Rules ✔️](https://github.com/codestates/snapet_client/wiki/Team-Rules)
 
 - 🦄 Management
   - [Requirements ✔️](https://github.com/codestates/snapet_client/wiki/Requirements) 
