@@ -1,5 +1,5 @@
 # Requirements
-tim team edited this page on Sep 16, 2020 · 2 revisions
+tim team edited this page on Feb 01, 2021 · 0 revisions
 
 # 프로젝트 요구사항
 ### Bare minimum requirements
@@ -26,5 +26,4 @@ tim team edited this page on Sep 16, 2020 · 2 revisions
 #### Features
 - follow / 친구 스토리보드 보기
 - private / public user page
-
 - pet voice & face with AI / Deep learning : 음성합성 
