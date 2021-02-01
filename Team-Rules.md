@@ -26,13 +26,13 @@
 - ClientSide
 
 ### node & npm 버전 통일 -
-- Node v12.18.2
-- NPM v6.14.5
+- Node v14.15.4
+- NPM v6.14.11
 
 ### lint -
 - recommended
 
 # Node version:
-### V12.18.2
-# React Native version:
-### V0.63
+### V14.15.4
+# React version:
+### V17.0.1
