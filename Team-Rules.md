@@ -12,6 +12,7 @@
 ### Issue 형식
 - [title] / body
 - Issue Card
+>![](file:///Users/seulji/Desktop/93300785-697bdd80-f832-11ea-8705-71b9a538373b.png)
 
 ### branch 이름 형식 -
 - feat / login
