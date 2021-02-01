@@ -1,1 +1,1 @@
-![](https://user-images.githubusercontent.com/58412533/89765812-052e7580-db32-11ea-92b8-89a8f325e74c.png)
+![](https://github.com/codestates/snapet_client/blob/master/DB%20Schema.png?raw=true)
