@@ -6,7 +6,9 @@
 <br>
 <details>
 <summary>윤어진</summary>
+
 <ul>
+<br>
 <li><a href=https://github.com/emilyoun><img src=https://img.shields.io/badge/github-emilyoun-9cf?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Full Stack</li>
   <li>Stack: NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element</li>
@@ -47,32 +49,9 @@
 </details>
 <br>
 <details>
-<summary>조슬지</summary>
-<ul>
-<li>
-<a href=https://github.com/Seulji-jo><img src=https://img.shields.io/badge/github-Seulji--jo-blueviolet?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: Full-Stack</li>
-  <li>Stack</li>
-<p>NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element, Firebase-Auth</p>
-  <li><span>Contributions</span>
-    <ul>
-      <li> 서버 사이드(All)</li>
-      <li> MYSql-Sequelize-CLI 구성</li>
-      <li> 유저 컨트롤러(상태메세지 변경, 유저이름 변경, 유저정보 요청)</li>
-      <li> 포토 컨트롤러(사진 업로드, 사진 삭제, 스토리보드 요청, 사진 설명 업데이트)</li>
-      <li> 팔로우 컨트롤러(친구 팔로우, 친구 언팔로우, 팔로우 목록 요청)</li>
-      <li> 클라이언트 사이드(friend list, config, social login, UI/UX)</li>
-      <li> Friend List(친구리스트 페이지, 친구 찾기 페이지, 친구 찾기 기능, 팔로우 기능, 언팔로우 기능, 친구 스토리보드 관람 기능)</li>
-      <li> Config(프로필 표시, 유저 이름 변경 기능, 상태 메세지 변경 기능, 앱 정보 표시, how to use, team 소개, 로그아웃)</li>
-      <li> Firebase-Auth Social Login(구글 로그인, 페이스북 로그인)</li>
-      <li> 앱 전체 UI/UX 디자인</li>
-    </ul>
-</ul>
-</details>
-<br>
-<details>
 <summary>최정완</summary>
 <ul>
+<br>
 <li><a href=https://github.com/choijw1116><img src=https://img.shields.io/badge/github-choijw1116-brightgreen?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Front-End</li>
   <li>Stack: React Native, React Navigation, React(Hook) Typescript</li>
@@ -105,8 +84,35 @@
 </details>
 <br>
 <details>
+<summary>조슬지</summary>
+<ul>
+<li>
+<br>
+<a href=https://github.com/Seulji-jo><img src=https://img.shields.io/badge/github-Seulji--jo-blueviolet?style=for-the-badge&logo=GitHub/></a></li>
+  <li>Position: Full-Stack</li>
+  <li>Stack</li>
+<p>NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element, Firebase-Auth</p>
+  <li><span>Contributions</span>
+    <ul>
+      <li> 서버 사이드(All)</li>
+      <li> MYSql-Sequelize-CLI 구성</li>
+      <li> 유저 컨트롤러(상태메세지 변경, 유저이름 변경, 유저정보 요청)</li>
+      <li> 포토 컨트롤러(사진 업로드, 사진 삭제, 스토리보드 요청, 사진 설명 업데이트)</li>
+      <li> 팔로우 컨트롤러(친구 팔로우, 친구 언팔로우, 팔로우 목록 요청)</li>
+      <li> 클라이언트 사이드(friend list, config, social login, UI/UX)</li>
+      <li> Friend List(친구리스트 페이지, 친구 찾기 페이지, 친구 찾기 기능, 팔로우 기능, 언팔로우 기능, 친구 스토리보드 관람 기능)</li>
+      <li> Config(프로필 표시, 유저 이름 변경 기능, 상태 메세지 변경 기능, 앱 정보 표시, how to use, team 소개, 로그아웃)</li>
+      <li> Firebase-Auth Social Login(구글 로그인, 페이스북 로그인)</li>
+      <li> 앱 전체 UI/UX 디자인</li>
+    </ul>
+</ul>
+</details>
+<br>
+
+<details>
 <summary>현승환</summary>
 <ul>
+<br>
   <li><a href=https://github.com/hyeon0416><img src=https://img.shields.io/badge/github-hyeon0416-blue?style=for-the-badge&logo=GitHub/></a> 
  </li>
   <li>Position:</li>
