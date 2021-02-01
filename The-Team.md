@@ -5,7 +5,7 @@
 <br>
 <br>
 <details>
-<summary>윤어진</summary>
+<summary>🐯 윤어진</summary>
 
 <ul>
 <br>
@@ -49,7 +49,7 @@
 </details>
 <br>
 <details>
-<summary>최정완</summary>
+<summary>🐰 최정완</summary>
 <ul>
 <br>
 <li><a href=https://github.com/choijw1116><img src=https://img.shields.io/badge/github-choijw1116-brightgreen?style=for-the-badge&logo=GitHub/></a></li>
@@ -84,7 +84,7 @@
 </details>
 <br>
 <details>
-<summary>조슬지</summary>
+<summary>🐼 조슬지</summary>
 <ul>
 <li>
 <br>
@@ -110,7 +110,7 @@
 <br>
 
 <details>
-<summary>현승환</summary>
+<summary>🐭 현승환</summary>
 <ul>
 <br>
   <li><a href=https://github.com/hyeon0416><img src=https://img.shields.io/badge/github-hyeon0416-blue?style=for-the-badge&logo=GitHub/></a> 
