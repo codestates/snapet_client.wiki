@@ -6,11 +6,11 @@
 ![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/3.png)
 # Login page
 ![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/4.png)
-# Signup pag
+# Signup page
 ![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/5.png)
 # myPage Posts
-![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/8.png) 
+![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/7.png) 
 # myPage About me 
-![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/6.png)
+![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/8.png)
 # Post page
-![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/7.png)
+![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/6.png)
