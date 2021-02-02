@@ -9,8 +9,8 @@
 # Signup pag
 ![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/5.png)
 # myPage Posts
-![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/6.png)
+![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/8.png) 
 # myPage About me 
-![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/7.png)
+![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/6.png)
 # Post page
-![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/8.png)
+![](https://github.com/codestates/snapet_client/blob/dev/images/prototype/7.png)
