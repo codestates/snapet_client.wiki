@@ -1,4 +1,4 @@
-- [🐶 Home](https://github.com/codestates/snapet_client/wiki)
+- [🐶 Home ✔️](https://github.com/codestates/snapet_client/wiki)
 
 - 🐱 The Team
   - [Roles ](https://github.com/codestates/snapet_client/wiki/The-Team)
