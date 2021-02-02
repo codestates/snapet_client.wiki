@@ -1,5 +1,8 @@
 
 <h1> 어떤 일을 하였나요?  </h1>
+토글을 클릭해주세요! 
+<br>
+<br>
 <details>
 <summary>List</summary>
 <div>
@@ -61,10 +64,9 @@ Back
 - MYSql-Sequelize-CLI 구성
 - MVC구성(?)
 </div>
+</details>
 
-토글을 클릭해주세요! 
-<br>
-<br>
+
 <br>
 <details>
 <summary>🐯 윤어진</summary>
