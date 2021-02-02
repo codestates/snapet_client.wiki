@@ -22,16 +22,16 @@
 Front
 ----------------------------------------------------------------------------------
 
-Login page
+- Login page
 로그인 기능
 
-signup page
+- signup page
 회원가입 기능
 
-Main page
+- Main page
 how to use
 
-Upload page
+- Upload page
 사진 drag & drop
 remove background API
 color기능(background에 색깔입히기)
@@ -39,17 +39,17 @@ download기능(클릭시 사진이 local computer로 다운로드)
 post기능(클릭시 postpage로 넘어가서 사진업로드, 사진 저장기능 (서버 전달), 사진에 대한 description 작성(글작성모달창))
 
 
-Post page
+- Post page
 서버에서 이미지 가져오기
 
 
-Mypage(post)
+- Mypage(post)
 로그아웃 기능
 사진삭제기능(삭제버튼클릭시 mypage와 postpage에서 둘다삭제)
 사진밑에 글내용 수정기능(수정버튼 클릭시 글내용 수정가능)
 
 
-Mypage(about me)
+- Mypage(about me)
 로그아웃 기능
 자기소개 수정기능(수정버튼(클릭시 내용이수정가능하게), 저장버튼(클릭시 내용저장))
 프로필 표시
