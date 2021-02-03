@@ -12,6 +12,7 @@
     <li>로그인 기능 (회원가입, 로그인, 로그아웃, 마이페이지)</li>
     <li>show pet photo feed</li>
     <li>사진 저장 (download to local storage)</li>
+    <li>access to other users’ mypage</li>
   </ul>
 </div>
 
@@ -21,7 +22,6 @@
   <div><strong>Features</strong></div>
   <ul>
     <li>like/ share / comments</li>
-    <li>access to other users’ mypage</li>
     <li>User Setting / profile</li>
     <li>프로필 사진</li>
     <li>고화질 사진 저장 (download to local storage)</li>
