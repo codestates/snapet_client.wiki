@@ -10,9 +10,9 @@
     <li>background removal api 사용</li>
     <li>background colour 변경</li>
     <li>로그인 기능 (회원가입, 로그인, 로그아웃, 마이페이지)</li>
-    <li>show pet photo feed</li>
+    <li>Feed 페이지 구현 - show pet photo feed</li>
     <li>사진 저장 (download to local storage)</li>
-    <li>access to other users’ mypage</li>
+    <li>다른 유저의 마이페이지로 접근 - access to other users’ mypage</li>
   </ul>
 </div>
 
@@ -22,7 +22,7 @@
   <div><strong>Features</strong></div>
   <ul>
     <li>like/ share / comments</li>
-    <li>User Setting / profile</li>
+    <li>유저정보 수정 - User Setting </li>
     <li>프로필 사진</li>
     <li>로그인시, 고화질 사진 저장 허용 (allow saving high res photo to local storage when logged in)</li>
   </ul>
@@ -33,9 +33,9 @@
 <div>
   <div><strong>Features<strong></div>
   <ul>
-    <li>follow / 친구 스토리보드 보기</li>
-    <li>private / public user page</li>
-    <li>pet voice & face with AI / Deep learning : 인공지능을 이용한 음성합성 및 얼굴 합성
+    <li>follow 기능 구현 / follower and following 스토리보드 보기</li>
+    <li>마이페이지 공개 / 비공개 설정 - private / public mypage</li>
+    <li>인공지능을 이용한 음성합성 및 얼굴 합성 - pet voice & face with AI / Deep learning
     </li>
   </ul>
 </div>
