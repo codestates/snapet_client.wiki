@@ -24,7 +24,7 @@
     <li>like/ share / comments</li>
     <li>User Setting / profile</li>
     <li>프로필 사진</li>
-    <li>고화질 사진 저장 (download to local storage)</li>
+    <li>로그인시, 고화질 사진 저장 허용 (allow saving high res photo to local storage when logged in)</li>
   </ul>
 </div>
 
