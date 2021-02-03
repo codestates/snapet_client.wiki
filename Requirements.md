@@ -36,9 +36,6 @@
     <li>follow / 친구 스토리보드 보기</li>
     <li>private / public user page</li>
     <li>pet voice & face with AI / Deep learning : 인공지능을 이용한 음성합성 및 얼굴 합성
-      <ul>
-        <li>이미지에 음성넣기</li>
-      </ul>
     </li>
   </ul>
 </div>
