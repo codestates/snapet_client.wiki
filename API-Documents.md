@@ -68,8 +68,8 @@ application/json
 ```
 email :  string
 ```
-## Response
-### Headers
+### Response
+#### Headers
 #### 200: OK
 ```
 {
@@ -90,4 +90,48 @@ email :  string
 err
 ```
 
+## post user profile image change
+### Request
+#### Headers
+```
+application/json
+```
+#### body parameters
+```
+image : string
+```
+### Response
+#### 200: OK
+```
+{
+    "id": PK,
+    "name": "name",
+    "email": "abc@gmail.com",
+    "profileimg": "change image",
+    "description":"hi",
+    "createdAt": "created time",
+}
+```
+
+## upload photos
+### Request
+#### Headers
+```
+application/json
+```
+#### body parameters
+```
+filepath : string , content : string
+```
+### Response
+#### 200:OK
+```
+{
+    "id" : "1",   
+}
+```
+#### 406: Not Acceptable
+```
+{    "406 Not Acceptable"    }
+```
 
