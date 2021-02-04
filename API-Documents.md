@@ -1,5 +1,5 @@
 # API Document
-[snapet API Documents](https://guspooh1.gitbook.io/snapet-server-api/snapet-api)
+[snapet API Documents](https://guspooh1.gitbook.io/snapet-server-api/)
 
 ![](https://github.com/codestates/snapet_client/blob/dev/images/api%20documents/snapet-login-1.png?raw=true)
 ![](https://github.com/codestates/snapet_client/blob/dev/images/api%20documents/snapet-login-2.png?raw=true)
