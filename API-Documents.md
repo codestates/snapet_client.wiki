@@ -134,4 +134,129 @@ filepath : string , content : string
 ```
 {    "406 Not Acceptable"    }
 ```
+## post update content
+### Request
+#### Headers
+```
+application/json
+```
+#### body parameters
+```
+filepath : number ,  content : string
+```
+### Response
+#### 200:OK
+```
+{    "id" : "1"    }
+```
+#### 406: Not Acceptable
+```
+{    "406 Not Acceptable"    }
+```
+
+## get photos
+### Request
+#### Headers
+```
+application/json
+```
+### Response
+#### 200:OK
+```
+photos:[
+    {
+        "id" : "1",
+        "filepath" : "image.jpg",
+        "content" : "blblblblblblbl",
+        "user_id" : "1234",
+        "created_at" : "2021-02-04",
+        "updated_at" : "2021-02-04"
+    },
+    {
+        "id" : "12",
+        "filepath" : "image.jpg",
+        "content" : "blblblblblblbl",
+        "user_id" : "123",
+        "created_at" : "2021-02-02",
+        "updated_at" : "2021-02-03"
+    }
+]
+```
+
+## post like photo
+### Request
+#### Headers
+```
+application/json
+```
+### Response
+#### 200:OK
+```
+{    "OK"    }
+```
+#### 500: Internal Server Error
+```
+err
+```
+
+## get mypage
+### Request
+#### Headers
+```
+application/json
+```
+### Response
+#### 200:OK
+```
+photos : [
+        {
+        "id" : "1",
+        "filepath" : "dog.jpg",
+        "content" : "blblblblblbl",
+        "created_at" : "2021-02-04",
+        "updated_at" : "2021-02-04"
+
+        },
+        {
+        "id" : "2",
+        "filepath" : "cat.jpg",
+        "content" : "blblblblblbl",
+        "created_at" : "2021-02-04",
+        "updated_at" : "2021-02-05"
+        }
+```
+
+## post update about me
+### Request
+#### Headers
+```
+application/json
+```
+#### body parameters
+```
+description : string
+```
+### Response
+#### 200:OK
+```
+{    "ok"    }
+```
+
+## post delete photo
+### Request
+#### Headers
+```
+application/json
+```
+#### body parameters
+```
+filepath : string
+```
+### Response
+#### 200:OK
+```
+{    "ok"    }
+```
+
+
 
