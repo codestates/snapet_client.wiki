@@ -1,7 +1,7 @@
 # API Document
 [snapet API Documents](https://guspooh1.gitbook.io/snapet-server-api/untitled)
 
-## post login
+## [post] login
 ### Request
 #### headers
 ```
@@ -15,18 +15,26 @@ email : string , password : string
 
 #### 200:OK
 ```
-{    "id" : "1"    }
+{
+    "data": {
+        "accessToken": "accessToken"
+    },
+    "message": "ok"
+}
 ```
 #### 404: Not Found
 ```
-{    "message": "invalid user"    }
+{
+    "data": null,
+    "message": "not authorized"
+}
 ```
 #### 500: Internal Server Error
 ```
 err
 ```
 
-## post logout
+## [post] logout
 ### Request
 #### Headers
 ```
@@ -38,7 +46,7 @@ application/json
 {    "message" : "logout sucessful"    }
 ```
 
-## post sign up
+## [post] signup
 ### Request
 #### Headers
 ```
@@ -46,55 +54,59 @@ application/json
 ```
 #### body parameters
 ```
-name : string , email :  string , password : string
+username : string , email :  string , password : string
 ```
 ### Response
 #### 200:OK
 ```
 {    "id" : "1"    }
 ```
+#### 422:Unprocessable Entity
+```
+"insufficient parameters supplied"
+```
 #### 400:Bad Request
 ```
-{    bad request    }
+"bad request"
 ```
 
-## get userinfo
+## [get] userinfo
 ### Request
 #### Headers
 ```
-application/json
-```
-#### body parameters
-```
-email :  string
+application/json,
+authorization
 ```
 ### Response
 #### Headers
 #### 200: OK
 ```
 {
-    "id": PK,
-    "name": "name",
-    "email": "abc@gmail.com",
-    "profileimg": "./image/dafault_profile.jpg", // default image
-    "description":"hi",
-    "createdAt": "created time",
+    "id": 1,
+    "username": "name",
+    "profileimg": "imagepath",
+    "description": null
 }
 ```
 #### 404:Not Found
 ```
-{    "존재 하지 않은 유저"    }
+"invalid access token"
 ```
-#### 500: Internal Server Error
+#### 404:Not Found
 ```
-err
+"wrong access token"
+```
+#### 404:Not Found
+```
+"invalid userInfo"
 ```
 
-## post user profile image change
+## [put] update profile image
 ### Request
 #### Headers
 ```
-application/json
+application/json,
+authorization
 ```
 #### body parameters
 ```
@@ -105,19 +117,29 @@ image : string
 ```
 {
     "id": PK,
-    "name": "name",
-    "email": "abc@gmail.com",
-    "profileimg": "change image",
-    "description":"hi",
-    "createdAt": "created time",
+    "username": "name",
+    "profileimg": "change image"
 }
 ```
+#### 404:Not Found
+```
+"invalid access token"
+```
+#### 404:Not Found
+```
+"wrong access token"
+```
+#### 404:Not Found
+```
+"invalid userInfo"
+```
 
-## upload photos
+## [post]new post
 ### Request
 #### Headers
 ```
-application/json
+application/json,
+authorization
 ```
 #### body parameters
 ```
@@ -130,11 +152,20 @@ filepath : string , content : string
     "id" : "1",   
 }
 ```
-#### 406: Not Acceptable
+#### 404:Not Found
 ```
-{    "406 Not Acceptable"    }
+"invalid access token"
 ```
-## post update content
+#### 404:Not Found
+```
+"wrong access token"
+```
+#### 404:Not Found
+```
+"invalid userInfo"
+```
+
+## [put] edit post description
 ### Request
 #### Headers
 ```
@@ -142,7 +173,7 @@ application/json
 ```
 #### body parameters
 ```
-filepath : number ,  content : string
+filepath : string ,  content : string
 ```
 ### Response
 #### 200:OK
@@ -151,10 +182,14 @@ filepath : number ,  content : string
 ```
 #### 406: Not Acceptable
 ```
-{    "406 Not Acceptable"    }
+"406 Not Acceptable"
+```
+#### 406: Not Acceptable
+```
+"변경 내용과 현재 내용 동일함"
 ```
 
-## get photos
+## [get] feed posts
 ### Request
 #### Headers
 ```
@@ -163,74 +198,105 @@ application/json
 ### Response
 #### 200:OK
 ```
-photos:[
+[
     {
-        "id" : "1",
-        "filepath" : "image.jpg",
-        "content" : "blblblblblblbl",
-        "user_id" : "1234",
-        "created_at" : "2021-02-04",
-        "updated_at" : "2021-02-04"
+        "id": 4,
+        "filepath": "././cat.jpg",
+        "content": null,
+        "createdAt": "2021-02-13T17:27:19.000Z",
+        "updatedAt": "2021-02-13T17:27:19.000Z",
+        "username": null,
+        "countLike": 0
     },
     {
-        "id" : "12",
-        "filepath" : "image.jpg",
-        "content" : "blblblblblblbl",
-        "user_id" : "123",
-        "created_at" : "2021-02-02",
-        "updated_at" : "2021-02-03"
-    }
+        "id": 6,
+        "filepath": "././kitty.jpg",
+        "content": null,
+        "createdAt": "2021-02-13T17:28:41.000Z",
+        "updatedAt": "2021-02-13T17:28:41.000Z",
+        "username": "name",
+        "countLike": 1
+    },
 ]
 ```
 
-## post like photo
+## [post] like photo
 ### Request
 #### Headers
 ```
-application/json
+application/json,
+authorization
+```
+#### body parameters
+```
+photoId : string
 ```
 ### Response
 #### 200:OK
 ```
-{    "OK"    }
+{    "click like"    }
+```
+#### 200:OK
+```
+{    "cancel like"    }
+```
+#### 404:Not Found
+```
+"invalid access token"
+```
+#### 404:Not Found
+```
+"wrong access token"
 ```
 #### 500: Internal Server Error
 ```
-err
+"error"
 ```
 
-## get mypage
+## [get] mypage posts
 ### Request
 #### Headers
 ```
-application/json
+application/json,
+authorization
 ```
 ### Response
 #### 200:OK
 ```
-photos : [
-        {
-        "id" : "1",
-        "filepath" : "dog.jpg",
-        "content" : "blblblblblbl",
-        "created_at" : "2021-02-04",
-        "updated_at" : "2021-02-04"
-
-        },
-        {
-        "id" : "2",
-        "filepath" : "cat.jpg",
-        "content" : "blblblblblbl",
-        "created_at" : "2021-02-04",
-        "updated_at" : "2021-02-05"
-        }
+[
+    {
+        "id": 12,
+        "filepath": "name.jpg",
+        "content": null,
+        "createdAt": "2021-02-14T06:57:25.000Z",
+        "updatedAt": "2021-02-14T06:57:25.000Z",
+        "countLike": 1
+    },
+    {
+        "id": 13,
+        "filepath": "a.jpg",
+        "content": null,
+        "createdAt": "2021-02-14T06:57:29.000Z",
+        "updatedAt": "2021-02-14T06:57:29.000Z",
+        "countLike": 0
+    }
+]
+```
+#### 404:Not Found
+```
+"invalid access token"
+```
+#### 404:Not Found
+```
+"wrong access token"
 ```
 
-## post update about me
+## [post] update about me
 ### Request
 #### Headers
 ```
-application/json
+application/json,
+authorization
 ```
 #### body parameters
 ```
@@ -239,10 +305,22 @@ description : string
 ### Response
 #### 200:OK
 ```
-{    "ok"    }
+"ok"
+```
+#### 404:Not Found
+```
+"invalid access token"
+```
+#### 404:Not Found
+```
+"wrong access token"
+```
+#### 404:Not Found
+```
+"invalid userInfo"
 ```
 
-## post delete photo
+## [post] delete photo
 ### Request
 #### Headers
 ```
