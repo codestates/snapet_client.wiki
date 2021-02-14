@@ -291,7 +291,7 @@ authorization
 "wrong access token"
 ```
 
-## [post] update about me
+## [put] update about me
 ### Request
 #### Headers
 ```
