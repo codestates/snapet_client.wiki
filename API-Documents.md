@@ -3,6 +3,7 @@
 
 <details>
 <summary>[post] login</summary>
+
 ## [post] login
 ```
 baseURL/login
@@ -43,6 +44,7 @@ err
 
 <details>
 <summary>[get] logout</summary>
+
 ## [get] logout
 ```
 baseURL/logout
@@ -62,6 +64,7 @@ application/json
 
 <details>
 <summary>[post] signup</summary>
+
 ## [post] signup
 ```
 baseURL/signup
@@ -93,6 +96,7 @@ username : string , email :  string , password : string
 
 <details>
 <summary>[get] userinfo</summary>
+
 ## [get] userinfo
 ```
 baseURL/userInfo
@@ -131,6 +135,7 @@ authorization
 
 <details>
 <summary>[put] update profile image</summary>
+
 ## [put] update profile image
 ```
 baseURL/updateProfileImg
@@ -171,6 +176,7 @@ image : string
 
 <details>
 <summary>[post]new post</summary>
+
 ## [post]new post
 ```
 baseURL/newpost
@@ -209,6 +215,7 @@ filepath : string , content : string
 
 <details>
 <summary>[put] edit post description</summary>
+
 ## [put] edit post description
 ```
 baseURL/editPostDescription
@@ -240,6 +247,7 @@ filepath : string ,  content : string
 
 <details>
 <summary>[get] feed posts</summary>
+
 ## [get] feed posts
 ```
 baseURL/feedPosts
@@ -278,6 +286,7 @@ application/json
 
 <details>
 <summary>[post] like photo</summary>
+
 ## [post] like photo
 ```
 baseURL/likePhoto
@@ -318,6 +327,7 @@ photoId : string
 
 <details>
 <summary>[get] mypage posts</summary>
+
 ## [get] mypage posts
 ```
 baseURL/mypagePosts
@@ -363,6 +373,7 @@ authorization
 
 <details>
 <summary>[put] update about me</summary>
+
 ## [put] update about me
 ```
 baseURL/updateAboutMe
@@ -399,6 +410,7 @@ description : string
 
 <details>
 <summary>[post] delete photo</summary>
+
 ## [post] delete photo
 ```
 baseURL/deletePhoto
