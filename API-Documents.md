@@ -134,6 +134,35 @@ authorization
 <br>
 
 <details>
+<summary>[post] backgroundRM</summary>
+
+## [post] backgroundRM
+```
+baseURL/removeBG
+```
+### Request
+#### headers
+```
+application/json
+```
+#### body parameters
+```
+image : file
+```
+### Response
+
+#### 200:OK
+```
+fs.writeFileSync("no-bg.png", body)
+```
+#### 404: Not Found
+```
+"error"
+```
+</details>
+<br>
+
+<details>
 <summary>[put] update profile image</summary>
 
 ## [put] update profile image
