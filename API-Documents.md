@@ -2,6 +2,9 @@
 [snapet API Documents](https://guspooh1.gitbook.io/snapet-server-api/untitled)
 
 ## [post] login
+```
+baseURL/login
+```
 ### Request
 #### headers
 ```
@@ -34,7 +37,10 @@ email : string , password : string
 err
 ```
 
-## [post] logout
+## [get] logout
+```
+baseURL/logout
+```
 ### Request
 #### Headers
 ```
@@ -47,6 +53,9 @@ application/json
 ```
 
 ## [post] signup
+```
+baseURL/signup
+```
 ### Request
 #### Headers
 ```
@@ -71,6 +80,9 @@ username : string , email :  string , password : string
 ```
 
 ## [get] userinfo
+```
+baseURL/userInfo
+```
 ### Request
 #### Headers
 ```
@@ -102,6 +114,9 @@ authorization
 ```
 
 ## [put] update profile image
+```
+baseURL/updateProfileImg
+```
 ### Request
 #### Headers
 ```
@@ -135,6 +150,9 @@ image : string
 ```
 
 ## [post]new post
+```
+baseURL/newpost
+```
 ### Request
 #### Headers
 ```
@@ -166,6 +184,9 @@ filepath : string , content : string
 ```
 
 ## [put] edit post description
+```
+baseURL/editPostDescription
+```
 ### Request
 #### Headers
 ```
@@ -190,6 +211,9 @@ filepath : string ,  content : string
 ```
 
 ## [get] feed posts
+```
+baseURL/feedPosts
+```
 ### Request
 #### Headers
 ```
@@ -221,6 +245,9 @@ application/json
 ```
 
 ## [post] like photo
+```
+baseURL/likePhoto
+```
 ### Request
 #### Headers
 ```
@@ -254,6 +281,9 @@ photoId : string
 ```
 
 ## [get] mypage posts
+```
+baseURL/mypagePosts
+```
 ### Request
 #### Headers
 ```
@@ -292,6 +322,9 @@ authorization
 ```
 
 ## [put] update about me
+```
+baseURL/updateAboutMe
+```
 ### Request
 #### Headers
 ```
@@ -321,6 +354,9 @@ description : string
 ```
 
 ## [post] delete photo
+```
+baseURL/deletePhoto
+```
 ### Request
 #### Headers
 ```
