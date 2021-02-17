@@ -87,7 +87,7 @@ Back
 </details>
 <br>
 <details>
-<summary>🐰 최정완</summary>
+<summary>🐰 오승익</summary>
 <ul>
 <br>
 <li><a href=https://github.com/choijw1116><img src=https://img.shields.io/badge/github-choijw1116-brightgreen?style=for-the-badge&logo=GitHub/></a></li>
@@ -99,7 +99,7 @@ Back
 </details>
 <br>
 <details>
-<summary>🐼 조슬지</summary>
+<summary>🐼 최고훈</summary>
 <ul>
 <li>
 <br>
